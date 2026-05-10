@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      SERVICE_NAME: portfolio-http-service
+      APP_ENV: local
+      VERSION: 1.0.0
